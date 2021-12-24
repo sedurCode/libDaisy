@@ -1,8 +1,5 @@
 var searchData=
 [
-  ['_7eanalogcontrol_866',['~AnalogControl',['../classdaisy_1_1_analog_control.html#af41762796b66f46994bedd364870bc17',1,'daisy::AnalogControl']]],
-  ['_7edaisypatch_867',['~DaisyPatch',['../classdaisy_1_1_daisy_patch.html#af99999edc9794d9a9ddcced92f0154e9',1,'daisy::DaisyPatch']]],
-  ['_7edaisypetal_868',['~DaisyPetal',['../classdaisy_1_1_daisy_petal.html#a3137e5f5a61dc58cf16a03abfe2e0c1e',1,'daisy::DaisyPetal']]],
-  ['_7egatein_869',['~GateIn',['../classdaisy_1_1_gate_in.html#af38fd662789d9d746f184703a2998f80',1,'daisy::GateIn']]],
-  ['_7eparameter_870',['~Parameter',['../classdaisy_1_1_parameter.html#ad29a1b19206bc6568d085ddb4eaa14d9',1,'daisy::Parameter']]]
+  ['zero_5fto_5f10_0',['ZERO_TO_10',['../classdaisy_1_1_m_a_x11300_driver.html#a907598f467ef006bbf5c15b9b352cd9aa5c8b5748dc40c6fd5064af585f5d3224',1,'daisy::MAX11300Driver::ZERO_TO_10()'],['../classdaisy_1_1_m_a_x11300_driver.html#ab1d7fdba107fa9770457c1c373dc23b4a5c8b5748dc40c6fd5064af585f5d3224',1,'daisy::MAX11300Driver::ZERO_TO_10()']]],
+  ['zero_5fto_5f2p5_1',['ZERO_TO_2P5',['../classdaisy_1_1_m_a_x11300_driver.html#a907598f467ef006bbf5c15b9b352cd9aaa4db7ece02d17dd62ee8459f8c07b04b',1,'daisy::MAX11300Driver']]]
 ];

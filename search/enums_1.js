@@ -1,6 +1,8 @@
 var searchData=
 [
-  ['counterdir_1266',['CounterDir',['../structdaisy_1_1_timer_handle_1_1_config.html#a0dd9b7de7144428da36ab1e140081e7b',1,'daisy::TimerHandle::Config']]],
-  ['ctrl_1267',['Ctrl',['../classdaisy_1_1_daisy_patch.html#aefa3638dd587fe20c48bbdfba3cd72b3',1,'daisy::DaisyPatch']]],
-  ['curve_1268',['Curve',['../classdaisy_1_1_parameter.html#a2fcb1b7095721f0de77594aabb9594da',1,'daisy::Parameter']]]
+  ['baudprescaler_0',['BaudPrescaler',['../structdaisy_1_1_spi_handle_1_1_config.html#a13476ab6f4b52024c1569945ff0bf383',1,'daisy::SpiHandle::Config']]],
+  ['bitdepth_1',['BitDepth',['../classdaisy_1_1_dac_handle.html#a0c969b1aa7f8549756e6309b3922e902',1,'daisy::DacHandle::BitDepth()'],['../structdaisy_1_1_sai_handle_1_1_config.html#aafe336101d7c50dd68e2611ccce7c808',1,'daisy::SaiHandle::Config::BitDepth()']]],
+  ['boardversion_2',['BoardVersion',['../classdaisy_1_1_daisy_seed.html#a59363a85e54eebb334d8663a215e5f12',1,'daisy::DaisySeed']]],
+  ['bufferstate_3',['BufferState',['../classdaisy_1_1_dac_handle.html#a30248a4615012854c7271b510ba7803c',1,'daisy::DacHandle::BufferState()'],['../classdaisy_1_1_wav_writer.html#a17e4799ade3a78bfb8cab25ac90f04eb',1,'daisy::WavWriter::BufferState()']]],
+  ['buswidth_4',['BusWidth',['../classdaisy_1_1_sdmmc_handler.html#a146e7b69e3d0c1a0c0fae316040d799b',1,'daisy::SdmmcHandler']]]
 ];
