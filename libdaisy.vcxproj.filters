@@ -355,9 +355,6 @@
     <ClCompile Include="Middlewares\ST\STM32_USB_Device_Library\Core\Src\usbd_ioreq.c">
       <Filter>Middleware_USB</Filter>
     </ClCompile>
-    <ClCompile Include="src\sys\fatfs.c">
-      <Filter>sys</Filter>
-    </ClCompile>
     <ClCompile Include="src\sys\system_stm32h7xx.c">
       <Filter>sys</Filter>
     </ClCompile>
@@ -367,13 +364,7 @@
     <ClCompile Include="src\per\adc.cpp">
       <Filter>per</Filter>
     </ClCompile>
-    <ClCompile Include="src\per\gpio.c">
-      <Filter>per</Filter>
-    </ClCompile>
     <ClCompile Include="src\per\i2c.cpp">
-      <Filter>per</Filter>
-    </ClCompile>
-    <ClCompile Include="src\per\qspi.c">
       <Filter>per</Filter>
     </ClCompile>
     <ClCompile Include="src\per\sdmmc.cpp">
@@ -397,9 +388,6 @@
     <ClCompile Include="src\hid\led.cpp">
       <Filter>hid</Filter>
     </ClCompile>
-    <ClCompile Include="src\hid\oled_display.cpp">
-      <Filter>hid</Filter>
-    </ClCompile>
     <ClCompile Include="src\hid\parameter.cpp">
       <Filter>hid</Filter>
     </ClCompile>
@@ -414,9 +402,6 @@
     </ClCompile>
     <ClCompile Include="src\hid\wavplayer.cpp">
       <Filter>hid</Filter>
-    </ClCompile>
-    <ClCompile Include="src\dev\sdram.c">
-      <Filter>dev</Filter>
     </ClCompile>
     <ClCompile Include="src\util\unique_id.c">
       <Filter>util</Filter>
@@ -435,9 +420,6 @@
     </ClCompile>
     <ClCompile Include="src\util\bsp_sd_diskio.c">
       <Filter>util</Filter>
-    </ClCompile>
-    <ClCompile Include="src\hid\midi.cpp">
-      <Filter>hid</Filter>
     </ClCompile>
     <ClCompile Include="src\usbd\usbd_cdc_if.c">
       <Filter>usbd</Filter>
@@ -484,7 +466,6 @@
     <ClCompile Include="src\dev\codec_ak4556.cpp">
       <Filter>dev</Filter>
     </ClCompile>
-    <ClCompile Include="src\per\tim.cpp" />
     <ClCompile Include="src\dev\sr_595.cpp">
       <Filter>dev</Filter>
     </ClCompile>
@@ -497,6 +478,67 @@
     <ClCompile Include="src\util\WaveTableLoader.cpp">
       <Filter>util</Filter>
     </ClCompile>
+    <ClCompile Include="src\dev\sdram.cpp">
+      <Filter>dev</Filter>
+    </ClCompile>
+    <ClCompile Include="src\per\tim.cpp">
+      <Filter>per</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hid\usb_host.cpp">
+      <Filter>hid</Filter>
+    </ClCompile>
+    <ClCompile Include="src\hid\usb_midi.cpp">
+      <Filter>hid</Filter>
+    </ClCompile>
+    <ClCompile Include="src\per\gpio.cpp">
+      <Filter>per</Filter>
+    </ClCompile>
+    <ClCompile Include="src\per\qspi.cpp">
+      <Filter>per</Filter>
+    </ClCompile>
+    <ClCompile Include="src\sys\fatfs.cpp">
+      <Filter>sys</Filter>
+    </ClCompile>
+    <ClCompile Include="src\usbh\usbh_conf.c">
+      <Filter>usbh</Filter>
+    </ClCompile>
+    <ClCompile Include="Middlewares\ST\STM32_USB_Host_Library\Core\Src\usbh_conf_template.c">
+      <Filter>Middleware_USB</Filter>
+    </ClCompile>
+    <ClCompile Include="Middlewares\ST\STM32_USB_Host_Library\Core\Src\usbh_core.c">
+      <Filter>Middleware_USB</Filter>
+    </ClCompile>
+    <ClCompile Include="Middlewares\ST\STM32_USB_Host_Library\Core\Src\usbh_ctlreq.c">
+      <Filter>Middleware_USB</Filter>
+    </ClCompile>
+    <ClCompile Include="Middlewares\ST\STM32_USB_Host_Library\Core\Src\usbh_ioreq.c">
+      <Filter>Middleware_USB</Filter>
+    </ClCompile>
+    <ClCompile Include="Middlewares\ST\STM32_USB_Host_Library\Core\Src\usbh_pipes.c">
+      <Filter>Middleware_USB</Filter>
+    </ClCompile>
+    <ClCompile Include="Middlewares\ST\STM32_USB_Host_Library\Class\MSC\Src\usbh_msc.c">
+      <Filter>Middleware_USB</Filter>
+    </ClCompile>
+    <ClCompile Include="Middlewares\ST\STM32_USB_Host_Library\Class\MSC\Src\usbh_msc_bot.c">
+      <Filter>Middleware_USB</Filter>
+    </ClCompile>
+    <ClCompile Include="Middlewares\ST\STM32_USB_Host_Library\Class\MSC\Src\usbh_msc_scsi.c">
+      <Filter>Middleware_USB</Filter>
+    </ClCompile>
+    <ClCompile Include="$(BSP_ROOT)\STM32H7xxxx\StartupFiles\startup_stm32h750xx.c">
+      <Filter>Device-specific files</Filter>
+    </ClCompile>
+    <ClCompile Include="Middlewares\ST\STM32_USB_Device_Library\Class\CDC\Src\usbd_cdc_if_template.c">
+      <Filter>STM32_USB_Device_Library\Class\CDC\Src</Filter>
+    </ClCompile>
+    <ClCompile Include="Middlewares\ST\STM32_USB_Device_Library\Core\Src\usbd_conf_template.c">
+      <Filter>STM32_USB_Device_Library\Core\Src</Filter>
+    </ClCompile>
+    <ClCompile Include="Middlewares\ST\STM32_USB_Device_Library\Core\Src\usbd_desc_template.c">
+      <Filter>STM32_USB_Device_Library\Core\Src</Filter>
+    </ClCompile>
+    <ClCompile Include="src\per\rng.cpp" />
   </ItemGroup>
   <ItemGroup>
     <ClInclude Include="Drivers\STM32H7xx_HAL_Driver\Inc\Legacy\stm32_hal_legacy.h">
@@ -996,9 +1038,6 @@
     <ClInclude Include="src\hid\led.h">
       <Filter>hid</Filter>
     </ClInclude>
-    <ClInclude Include="src\hid\oled_display.h">
-      <Filter>hid</Filter>
-    </ClInclude>
     <ClInclude Include="src\hid\parameter.h">
       <Filter>hid</Filter>
     </ClInclude>
@@ -1113,6 +1152,65 @@
     <ClInclude Include="src\util\WavWriter.h">
       <Filter>util</Filter>
     </ClInclude>
+    <ClInclude Include="src\hid\MidiEvent.h" />
+    <ClInclude Include="src\hid\disp\display.h">
+      <Filter>disp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hid\disp\graphics_common.h">
+      <Filter>disp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hid\disp\oled_display.h">
+      <Filter>disp</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hid\usb_midi.h">
+      <Filter>hid</Filter>
+    </ClInclude>
+    <ClInclude Include="src\hid\usb_host.h">
+      <Filter>hid</Filter>
+    </ClInclude>
+    <ClInclude Include="src\usbh\usbh_conf.h">
+      <Filter>usbh</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Host_Library\Core\Inc\usbh_conf_template.h">
+      <Filter>Middleware_USB</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Host_Library\Core\Inc\usbh_core.h">
+      <Filter>Middleware_USB</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Host_Library\Core\Inc\usbh_ctlreq.h">
+      <Filter>Middleware_USB</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Host_Library\Core\Inc\usbh_def.h">
+      <Filter>Middleware_USB</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Host_Library\Core\Inc\usbh_ioreq.h">
+      <Filter>Middleware_USB</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Host_Library\Core\Inc\usbh_pipes.h">
+      <Filter>Middleware_USB</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Host_Library\Class\MSC\Inc\usbh_msc.h">
+      <Filter>Middleware_USB</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Host_Library\Class\MSC\Inc\usbh_msc_bot.h">
+      <Filter>Middleware_USB</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Host_Library\Class\MSC\Inc\usbh_msc_scsi.h">
+      <Filter>Middleware_USB</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Device_Library\Class\CDC\Inc\usbd_cdc_if_template.h">
+      <Filter>STM32_USB_Device_Library\Class\CDC\Inc</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Device_Library\Core\Inc\usbd_conf_template.h">
+      <Filter>STM32_USB_Device_Library\Core\Inc</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Device_Library\Core\Inc\usbd_def.h">
+      <Filter>STM32_USB_Device_Library\Core\Inc</Filter>
+    </ClInclude>
+    <ClInclude Include="Middlewares\ST\STM32_USB_Device_Library\Core\Inc\usbd_desc_template.h">
+      <Filter>STM32_USB_Device_Library\Core\Inc</Filter>
+    </ClInclude>
+    <ClInclude Include="src\per\rng.h" />
   </ItemGroup>
   <ItemGroup>
     <None Include="stm32.props" />
@@ -1159,6 +1257,60 @@
     </Filter>
     <Filter Include="boards">
       <UniqueIdentifier>{6f3e94cb-2892-489f-9425-85b28f730729}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="disp">
+      <UniqueIdentifier>{cf6e6489-aa32-4364-81e5-625a255e9cdf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="usbh">
+      <UniqueIdentifier>{3a97d1e0-cac8-43ac-9525-489c2da17e70}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Device_Library">
+      <UniqueIdentifier>{642882f9-c00d-4956-896c-90b309fc5e26}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Device_Library\Class">
+      <UniqueIdentifier>{43770fa4-735f-452c-a110-ea6b1745fe92}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Device_Library\Class\CDC">
+      <UniqueIdentifier>{04a4fdcc-1d5f-4eaa-9bb4-e8335df8a0ba}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Device_Library\Class\CDC\Inc">
+      <UniqueIdentifier>{b5d5b2d7-7e38-4c0d-a5ca-b2b00587f603}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Device_Library\Class\CDC\Src">
+      <UniqueIdentifier>{a4eab8a6-ddbf-45d4-bf02-df6cb12ad02f}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Device_Library\Core">
+      <UniqueIdentifier>{c0937c92-7397-4de1-ac40-56ff19b28474}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Device_Library\Core\Inc">
+      <UniqueIdentifier>{d95932d5-0b00-4d39-a931-e775f77eb063}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Device_Library\Core\Src">
+      <UniqueIdentifier>{96b3fdbc-aa2f-4230-baad-462ebeb2c108}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Host_Library">
+      <UniqueIdentifier>{7db168b8-dfc4-41ff-846c-518cee418b01}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Host_Library\Class">
+      <UniqueIdentifier>{65cf252f-c252-4e90-8451-d0eac078db33}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Host_Library\Class\MSC">
+      <UniqueIdentifier>{57fd6e42-03d5-4987-84b8-46fd2fe83f41}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Host_Library\Class\MSC\Inc">
+      <UniqueIdentifier>{eb628cc3-cac7-4134-ba3d-389b6fbc77df}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Host_Library\Class\MSC\Src">
+      <UniqueIdentifier>{22c57b13-a37c-4f84-9c19-772d6f18be0b}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Host_Library\Core">
+      <UniqueIdentifier>{c9a591b2-0fcb-4f17-a642-0692415bc154}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Host_Library\Core\Inc">
+      <UniqueIdentifier>{1da4c78a-2022-45e2-9c43-18eff7818cbf}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="STM32_USB_Host_Library\Core\Src">
+      <UniqueIdentifier>{fac5b7c9-e6ee-45db-bdab-abdbfe2e4395}</UniqueIdentifier>
     </Filter>
   </ItemGroup>
 </Project>
