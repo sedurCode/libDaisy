@@ -7,23 +7,23 @@ var hierarchy =
     [ "daisy::AllSoundOffEvent", "structdaisy_1_1_all_sound_off_event.html", null ],
     [ "daisy::AnalogControl", "classdaisy_1_1_analog_control.html", null ],
     [ "daisy::AudioHandle", "classdaisy_1_1_audio_handle.html", null ],
-    [ "daisy::BlockingSpiTransport", "classdaisy_1_1_blocking_spi_transport.html", null ],
     [ "daisy::ButtonMonitor< BackendType, numButtons >", "classdaisy_1_1_button_monitor.html", null ],
     [ "daisy::ChannelPressureEvent", "structdaisy_1_1_channel_pressure_event.html", null ],
     [ "daisy::Color", "classdaisy_1_1_color.html", null ],
     [ "daisy::AudioHandle::Config", "structdaisy_1_1_audio_handle_1_1_config.html", null ],
-    [ "daisy::BlockingSpiTransport::Config", "structdaisy_1_1_blocking_spi_transport_1_1_config.html", null ],
     [ "daisy::DacHandle::Config", "structdaisy_1_1_dac_handle_1_1_config.html", null ],
     [ "daisy::FatFSInterface::Config", "structdaisy_1_1_fat_f_s_interface_1_1_config.html", null ],
     [ "daisy::GPIO::Config", "structdaisy_1_1_g_p_i_o_1_1_config.html", null ],
     [ "daisy::I2CHandle::Config", "structdaisy_1_1_i2_c_handle_1_1_config.html", null ],
     [ "daisy::LcdHD44780::Config", "structdaisy_1_1_lcd_h_d44780_1_1_config.html", null ],
-    [ "daisy::MAX11300Driver< Transport >::Config", "structdaisy_1_1_m_a_x11300_driver_1_1_config.html", null ],
+    [ "daisy::MAX11300Driver< Transport, num_devices >::Config", "structdaisy_1_1_m_a_x11300_driver_1_1_config.html", null ],
+    [ "daisy::MAX11300MultiSlaveSpiTransport::Config< numDevices >", "structdaisy_1_1_m_a_x11300_multi_slave_spi_transport_1_1_config.html", null ],
     [ "daisy::Mcp23017Transport::Config", "structdaisy_1_1_mcp23017_transport_1_1_config.html", null ],
     [ "daisy::Mcp23X17< Transport >::Config", "structdaisy_1_1_mcp23_x17_1_1_config.html", null ],
     [ "daisy::MidiHandler< Transport >::Config", "structdaisy_1_1_midi_handler_1_1_config.html", null ],
     [ "daisy::MidiUartTransport::Config", "structdaisy_1_1_midi_uart_transport_1_1_config.html", null ],
     [ "daisy::MidiUsbTransport::Config", "structdaisy_1_1_midi_usb_transport_1_1_config.html", null ],
+    [ "daisy::MultiSlaveSpiHandle::Config", "structdaisy_1_1_multi_slave_spi_handle_1_1_config.html", null ],
     [ "daisy::OledDisplay< DisplayDriver >::Config", "structdaisy_1_1_oled_display_1_1_config.html", null ],
     [ "daisy::QSPIHandle::Config", "structdaisy_1_1_q_s_p_i_handle_1_1_config.html", null ],
     [ "daisy::SaiHandle::Config", "structdaisy_1_1_sai_handle_1_1_config.html", null ],
@@ -50,6 +50,7 @@ var hierarchy =
     [ "daisy::DaisyPod", "classdaisy_1_1_daisy_pod.html", null ],
     [ "daisy::DaisySeed", "classdaisy_1_1_daisy_seed.html", null ],
     [ "daisy::DaisyVersio", "classdaisy_1_1_daisy_versio.html", null ],
+    [ "daisy::MAX11300Types::DmaBuffer", "structdaisy_1_1_m_a_x11300_types_1_1_dma_buffer.html", null ],
     [ "dsy_gpio", "structdsy__gpio.html", null ],
     [ "dsy_gpio_pin", "structdsy__gpio__pin.html", null ],
     [ "DSY_SD_CardInfoTypeDef", "struct_d_s_y___s_d___card_info_type_def.html", null ],
@@ -57,6 +58,9 @@ var hierarchy =
     [ "daisy::FatFSInterface", "classdaisy_1_1_fat_f_s_interface.html", null ],
     [ "daisy::FIFOBase< T >", "classdaisy_1_1_f_i_f_o_base.html", [
       [ "daisy::FIFO< T, capacity >", "classdaisy_1_1_f_i_f_o.html", null ]
+    ] ],
+    [ "daisy::FIFOBase< Event >", "classdaisy_1_1_f_i_f_o_base.html", [
+      [ "daisy::FIFO< Event, 256 >", "classdaisy_1_1_f_i_f_o.html", null ]
     ] ],
     [ "daisy::FixedCapStrBase< CharType >", "classdaisy_1_1_fixed_cap_str_base.html", null ],
     [ "daisy::FixedCapStrBase< char >", "classdaisy_1_1_fixed_cap_str_base.html", [
@@ -70,6 +74,7 @@ var hierarchy =
     [ "daisy::LcdHD44780", "classdaisy_1_1_lcd_h_d44780.html", null ],
     [ "daisy::Led", "classdaisy_1_1_led.html", null ],
     [ "daisy::LedDriverPca9685< numDrivers, persistentBufferContents >", "classdaisy_1_1_led_driver_pca9685.html", null ],
+    [ "daisy::LedDriverPca9685< 2, true >", "classdaisy_1_1_led_driver_pca9685.html", null ],
     [ "daisy::LocalControlEvent", "structdaisy_1_1_local_control_event.html", null ],
     [ "daisy::Logger< dest >", "classdaisy_1_1_logger.html", null ],
     [ "daisy::Logger< LOGGER_NONE >", "classdaisy_1_1_logger_3_01_l_o_g_g_e_r___n_o_n_e_01_4.html", null ],
@@ -82,7 +87,8 @@ var hierarchy =
       [ "daisy::MappedIntValue", "classdaisy_1_1_mapped_int_value.html", null ],
       [ "daisy::MappedStringListValue", "classdaisy_1_1_mapped_string_list_value.html", null ]
     ] ],
-    [ "daisy::MAX11300Driver< Transport >", "classdaisy_1_1_m_a_x11300_driver.html", null ],
+    [ "daisy::MAX11300Driver< Transport, num_devices >", "classdaisy_1_1_m_a_x11300_driver.html", null ],
+    [ "daisy::MAX11300MultiSlaveSpiTransport", "classdaisy_1_1_m_a_x11300_multi_slave_spi_transport.html", null ],
     [ "daisy::Mcp23017Transport", "classdaisy_1_1_mcp23017_transport.html", null ],
     [ "daisy::Mcp23X17< Transport >", "classdaisy_1_1_mcp23_x17.html", null ],
     [ "daisy::MidiEvent", "structdaisy_1_1_midi_event.html", null ],
@@ -92,6 +98,7 @@ var hierarchy =
     [ "daisy::MidiUsbTransport", "classdaisy_1_1_midi_usb_transport.html", null ],
     [ "daisy::MonoModeOnEvent", "structdaisy_1_1_mono_mode_on_event.html", null ],
     [ "daisy::MTCQuarterFrameEvent", "structdaisy_1_1_m_t_c_quarter_frame_event.html", null ],
+    [ "daisy::MultiSlaveSpiHandle", "classdaisy_1_1_multi_slave_spi_handle.html", null ],
     [ "daisy::NoteOffEvent", "structdaisy_1_1_note_off_event.html", null ],
     [ "daisy::NoteOnEvent", "structdaisy_1_1_note_on_event.html", null ],
     [ "daisy::OmniModeOffEvent", "structdaisy_1_1_omni_mode_off_event.html", null ],
@@ -100,12 +107,16 @@ var hierarchy =
       [ "daisy::OneBitGraphicsDisplayImpl< OledDisplay< DisplayDriver > >", "classdaisy_1_1_one_bit_graphics_display_impl.html", [
         [ "daisy::OledDisplay< DisplayDriver >", "classdaisy_1_1_oled_display.html", null ]
       ] ],
+      [ "daisy::OneBitGraphicsDisplayImpl< OledDisplay< daisy::SSD130xDriver > >", "classdaisy_1_1_one_bit_graphics_display_impl.html", [
+        [ "daisy::OledDisplay< daisy::SSD130xDriver >", "classdaisy_1_1_oled_display.html", null ]
+      ] ],
       [ "daisy::OneBitGraphicsDisplayImpl< ChildType >", "classdaisy_1_1_one_bit_graphics_display_impl.html", null ]
     ] ],
     [ "daisy::Parameter", "classdaisy_1_1_parameter.html", null ],
     [ "daisy::Pcm3060", "classdaisy_1_1_pcm3060.html", null ],
     [ "daisy::PersistentStorage< SettingStruct >", "classdaisy_1_1_persistent_storage.html", null ],
     [ "daisy::Pin", "structdaisy_1_1_pin.html", null ],
+    [ "daisy::MAX11300MultiSlaveSpiTransport::Config< numDevices >::PinConfig", "structdaisy_1_1_m_a_x11300_multi_slave_spi_transport_1_1_config_1_1_pin_config.html", null ],
     [ "daisy::PitchBendEvent", "structdaisy_1_1_pitch_bend_event.html", null ],
     [ "daisy::PolyModeOnEvent", "structdaisy_1_1_poly_mode_on_event.html", null ],
     [ "daisy::PolyphonicKeyPressureEvent", "structdaisy_1_1_polyphonic_key_pressure_event.html", null ],
@@ -117,12 +128,14 @@ var hierarchy =
     [ "daisy::ResetAllControllersEvent", "structdaisy_1_1_reset_all_controllers_event.html", null ],
     [ "daisy::RgbLed", "classdaisy_1_1_rgb_led.html", null ],
     [ "daisy::RingBuffer< T, size >", "classdaisy_1_1_ring_buffer.html", null ],
+    [ "daisy::RingBuffer< daisy::MidiEvent, 256 >", "classdaisy_1_1_ring_buffer.html", null ],
     [ "daisy::RingBuffer< T, 0 >", "classdaisy_1_1_ring_buffer_3_01_t_00_010_01_4.html", null ],
     [ "daisy::SaiHandle", "classdaisy_1_1_sai_handle.html", null ],
     [ "daisy::ScopedIrqBlocker", "classdaisy_1_1_scoped_irq_blocker.html", null ],
     [ "daisy::SdmmcHandler", "classdaisy_1_1_sdmmc_handler.html", null ],
     [ "SdramHandle", "class_sdram_handle.html", null ],
     [ "daisy::ShiftRegister4021< num_daisychained, num_parallel >", "classdaisy_1_1_shift_register4021.html", null ],
+    [ "daisy::ShiftRegister4021< 2 >", "classdaisy_1_1_shift_register4021.html", null ],
     [ "ShiftRegister595", "class_shift_register595.html", null ],
     [ "daisy::SongPositionPointerEvent", "structdaisy_1_1_song_position_pointer_event.html", null ],
     [ "daisy::SongSelectEvent", "structdaisy_1_1_song_select_event.html", null ],
@@ -133,6 +146,12 @@ var hierarchy =
     [ "daisy::SSD130xI2CTransport", "classdaisy_1_1_s_s_d130x_i2_c_transport.html", null ],
     [ "daisy::StackBase< T >", "classdaisy_1_1_stack_base.html", [
       [ "daisy::Stack< T, capacity >", "classdaisy_1_1_stack.html", null ]
+    ] ],
+    [ "daisy::StackBase< daisy::UiCanvasDescriptor >", "classdaisy_1_1_stack_base.html", [
+      [ "daisy::Stack< daisy::UiCanvasDescriptor, kMaxNumCanvases >", "classdaisy_1_1_stack.html", null ]
+    ] ],
+    [ "daisy::StackBase< daisy::UiPage * >", "classdaisy_1_1_stack_base.html", [
+      [ "daisy::Stack< daisy::UiPage *, kMaxNumPages >", "classdaisy_1_1_stack.html", null ]
     ] ],
     [ "daisy::Switch", "classdaisy_1_1_switch.html", null ],
     [ "daisy::Switch3", "classdaisy_1_1_switch3.html", null ],
