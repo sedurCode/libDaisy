@@ -88,6 +88,7 @@ var group__serial =
           [ "SPI_5", "structdaisy_1_1_spi_handle_1_1_config.html#a446ef992a86b93c86fa966f42375586dad542978ab136ddc731480ff46302acb9", null ],
           [ "SPI_6", "structdaisy_1_1_spi_handle_1_1_config.html#a446ef992a86b93c86fa966f42375586dac81c898df22f87db948fdb3f9377314b", null ]
         ] ],
+        [ "Config", "structdaisy_1_1_spi_handle_1_1_config.html#ac8f7dcc5214fc0b910e7755deac5e5f5", null ],
         [ "baud_prescaler", "structdaisy_1_1_spi_handle_1_1_config.html#aafe290af675fa8107f3692353e2f60b1", null ],
         [ "clock_phase", "structdaisy_1_1_spi_handle_1_1_config.html#a87e4362d9c238f2401231b0209780415", null ],
         [ "clock_polarity", "structdaisy_1_1_spi_handle_1_1_config.html#a035f8343e15d67d087f019f6256a0e81", null ],
@@ -187,6 +188,7 @@ var group__serial =
           [ "BITS_8", "structdaisy_1_1_uart_handler_1_1_config.html#ab6153f90fb41fbfe3c95a48b63dbfcd2a506328a07de044eef05ac29ed6b48a7e", null ],
           [ "BITS_9", "structdaisy_1_1_uart_handler_1_1_config.html#ab6153f90fb41fbfe3c95a48b63dbfcd2a9ab6572ed9c11c2b6bd8e9876730ea8c", null ]
         ] ],
+        [ "Config", "structdaisy_1_1_uart_handler_1_1_config.html#a8fb7fc98d0066fa010457bbe092d434b", null ],
         [ "baudrate", "structdaisy_1_1_uart_handler_1_1_config.html#aaa158f6471d11b79c9873215bac76df7", null ],
         [ "mode", "structdaisy_1_1_uart_handler_1_1_config.html#a3b30e6ff02efbb4829b888f7d93091ea", null ],
         [ "parity", "structdaisy_1_1_uart_handler_1_1_config.html#ac48641737eaf10a6d0c78172aff2762a", null ],
