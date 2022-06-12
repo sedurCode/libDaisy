@@ -145,6 +145,10 @@ ifdef DAISYSP_DIR
 C_INCLUDES += -I$(DAISYSP_DIR)/Source
 endif
 
+ifdef SEDSLIB_DIR
+C_INCLUDES += -I$(SEDSLIB_DIR)/src
+endif
+
 # Include FATFS files
 # This does not include the additional option files
 # for Japanese, Simplified/Traditional Chinese, or Korean
@@ -244,6 +248,11 @@ LIBDIR += -L$(LIBDAISY_DIR)/build
 ifdef DAISYSP_DIR
 LIBS += -ldaisysp
 LIBDIR += -L $(DAISYSP_DIR)/build
+endif
+
+ifdef SEDSLIB_DIR
+LIBS += -lsedslib
+LIBDIR += -L $(SEDSLIB_DIR)/build
 endif
 
 LDFLAGS ?=
