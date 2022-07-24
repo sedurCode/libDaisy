@@ -156,20 +156,20 @@ var NAVTREEINDEX =
 [
 "_abstract_menu_8h.html",
 "classdaisy_1_1_apds9960.html#a3e2dfaffe42d0bc1482da0d0e0fbad92",
-"classdaisy_1_1_daisy_petal.html#a8588251c1467e19448ee5c6d9cd8d721",
-"classdaisy_1_1_f_i_f_o_base.html#a51da8233acfa08debf27271b48cf3d9a",
-"classdaisy_1_1_logger.html#aa6626e0cc32e5d8a4259168bc05fc8bb",
-"classdaisy_1_1_neo_pixel.html#aa1ff6bded0f7dc85cb5fbf089f62f398",
-"classdaisy_1_1_rectangle.html#ad0bfe51ad42a8233906b700bef4e0118",
-"classdaisy_1_1_tlv493d.html#abe703bf1282ecef167a6b81ec33cfd3f",
-"classes.html",
-"functions_func_h.html",
-"group__flash.html#ga7e086caffc322edd284f901286bbc47d",
-"i2c_8h.html",
-"neopixel_8h.html#a722066abc60b560235b3b22082c2e68e",
-"structdaisy_1_1_icm20948_spi_transport_1_1_config.html#aa739d6c3ab8b8e406ba3dfacd85f5626",
-"structdaisy_1_1_song_select_event.html",
-"uniondaisy_1_1_neo_trellis_1_1key_state.html#a185201f539d871e30b2ceafee50b87f1"
+"classdaisy_1_1_daisy_patch.html#af99999edc9794d9a9ddcced92f0154e9",
+"classdaisy_1_1_dps310_i2_c_transport.html#a40162180243c83a1e86cd28c22ba1d0d",
+"classdaisy_1_1_icm20948_i2_c_transport.html#a7b5d7f8e3ff614f44b8eede5b881f00a",
+"classdaisy_1_1_multi_slave_spi_handle.html#ab2455acb7a9503d845df7ec55fff51bb",
+"classdaisy_1_1_q_s_p_i_handle.html#aac911aafbe4840fa80c4181982a4c72e",
+"classdaisy_1_1_timer_handle.html#a31742af4d164ed7787ffba2c95158ef9",
+"classdaisy_1_1patch__sm_1_1_daisy_patch_s_m.html#a20debb020afaf6ee3888aa3ea1891a29",
+"flash___i_s25_l_p080_d_8h.html#a8a9ee23be3785c756f80ca25b7a2e775",
+"group__flash.html#ga3b7e0d2d5d8c080c64110cd29f6ca4ad",
+"group__utility.html#ga8d8655b2e25c2da93fcb1cd9a493bdd4",
+"md_doc_md__a7__getting__started__daisy__bootloader.html#autotoc_md51",
+"structdaisy_1_1_fat_f_s_interface_1_1_config.html#aa749d7b2739147217cfbc38c99462334a9fd09442cf8e39f248d0984128076185",
+"structdaisy_1_1_s_s_d130x_i2_c_transport_1_1_config.html#a51b14efb0b5e7871328f53407377b67a",
+"structdsy__gpio.html#a12e4d73b334e9caedb135224bd288384"
 ];
 
 var SYNCONMSG = 'click to disable panel synchronisation';
